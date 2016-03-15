@@ -5,6 +5,7 @@
 1. Bump version in `package.json`;
 1. `$ git commit -a -m"Bump vX.X.X."`;
 1. `$ git push`;
+1. `$ git tag vX.X.X`;
 1. `$ git push origin vX.X.X`;
 1. `$ npm run publish-to-npm`;
 1. Check CDN url is OK: https://npmcdn.com/react-jsonschema-form/dist/react-jsonschema-form.js;
